@@ -1,0 +1,41 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1e1e1e;
+    padding: 15px 30px;
+    border-bottom: 1px solid #2d2d2d;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.navbar-logo {
+    color: #ff4757;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+.navbar-links {
+    display: flex;
+    gap: 20px;
+}
+
+.nav-item {
+    color: #aaaaaa;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 8px 16px;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+}
+
+.nav-item:hover {
+    color: #ffffff;
+    background-color: #2d2d2d;
+}
+
+/* Style de l'onglet actuellement sélectionné */
+.nav-item.active {
+    color: #ffffff;
+    background-color: #ff4757; /* Devient rouge pour montrer où on se trouve */
+}

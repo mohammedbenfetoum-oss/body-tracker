@@ -1,0 +1,11 @@
+ /* Style appliqué à toute la page du navigateur */
+ body {
+  margin: 0;
+  padding: 0;
+  background-color: #121212; /* On garde notre superbe fond sombre */
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  
+  /* On enlève le centrage flex global qui écrasait tout */
+  display: block; 
+}

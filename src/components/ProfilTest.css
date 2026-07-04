@@ -1,0 +1,84 @@
+ /* 1. Le conteneur principal (La carte) */
+.profil-container {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    max-width: 450px;
+    margin: 40px auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 2. Le titre principal */
+.profil-container h2 {
+    text-align: center;
+    color: #ff4757;
+    margin-bottom: 25px;
+    font-size: 1.5rem;
+}
+
+/* 3. L'alignement de chaque ligne (Label + Input) */
+.form-group {
+    display: flex;
+    flex-direction: column; /* Aligne le label au-dessus de l'input */
+    margin-bottom: 20px;   /* Espace entre les blocs */
+}
+
+/* 4. Le style des étiquettes (Labels) */
+.form-group label {
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: #cccccc;        /* Gris clair pour un contraste doux */
+}
+
+/* 5. Le style des champs de saisie (Inputs et Select) */
+.form-group input, 
+.form-group select {
+    background-color: #2d2d2d; /* Fond plus clair que la carte pour ressortir */
+    color: #ffffff;
+    border: 1px solid #444444;
+    padding: 10px 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s ease;
+}
+
+/* Effet quand on clique dans une case */
+.form-group input:focus, 
+.form-group select:focus {
+    border-color: #ff4757; /* Le bord devient rouge fitness */
+}
+
+/* 6. Le bouton de validation */
+.btn-submit {
+    width: 100%;
+    background-color: #ff4757;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    margin-top: 10px;
+}
+
+/* Effet au survol du bouton */
+.btn-submit:hover {
+    background-color: #e04050; /* Devient un poil plus foncé au survol */
+}
+
+/* 7. Le message de succès */
+.success-message {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+    color: #2ed573;            /* Un beau vert pour le succès */
+    background-color: rgba(46, 213, 115, 0.1); /* Fond vert très transparent */
+    padding: 10px;
+    border-radius: 6px;
+}

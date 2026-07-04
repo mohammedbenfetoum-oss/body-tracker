@@ -1,0 +1,90 @@
+ .dashboard-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #ffffff;
+}
+
+.dashboard-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.dashboard-subtitle {
+    margin-top: 8px;
+    color: #8e8e8e;
+    font-size: 0.95rem;
+}
+
+.dashboard-error {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #ff7f7f;
+    font-weight: 600;
+}
+
+.dashboard-header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.dashboard-header p {
+    color: #aaaaaa;
+    font-size: 1.1rem;
+}
+
+/* Grille adaptative pour les cartes */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+/* Style de base d'une carte de stat */
+.stat-card {
+    background-color: #1e1e1e;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    border: 1px solid #2d2d2d;
+    transition: transform 0.2s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px); /* Petit effet de lévitation au survol */
+}
+
+.stat-card h3 {
+    margin: 0 0 15px 0;
+    font-size: 1.1rem;
+    color: #aaaaaa;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.main-stat {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.main-stat .unit {
+    font-size: 1.2rem;
+    color: #aaaaaa;
+    font-weight: normal;
+}
+
+.stat-card p {
+    margin: 0;
+    font-size: 0.95rem;
+    color: #ff4757; /* Couleur rouge/corail par défaut */
+    font-weight: 600;
+}
+
+/* Couleurs personnalisées pour chaque carte */
+.stat-card.calories .main-stat { color: #ff9f43; } /* Orange pour la nourriture */
+.stat-card.weight .main-stat { color: #2ed573; }   /* Vert pour le poids */
+.stat-card.countdown .main-stat { color: #ff4757; }/* Rouge pour la compétition */
